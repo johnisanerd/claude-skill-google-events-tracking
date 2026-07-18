@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-google-events-tracking",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Track Google Events listings as structured JSON with the Apify Google Events Scraper.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-google-events-tracking",
+      "source": "./apify-google-events-tracking",
+      "skills": "./",
+      "description": "Track Google Events listings as structured JSON. Query by city, venue, or artist with date filters; one row per results page with event titles, dates, addresses, venue ratings, and ticket links, ready to diff across runs.",
+      "keywords": ["apify", "google-events", "events", "event-tracking", "scraper", "json", "monitoring", "mcp", "claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
